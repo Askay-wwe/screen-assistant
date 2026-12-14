@@ -1,0 +1,12 @@
+PyQt6>=6.6
+mss>=9.0
+Pillow>=10.0
+numpy>=1.26
+pynput>=1.7.6
+Pygments>=2.17
+Markdown>=3.5
+keyring>=24.0
+anthropic>=0.80
+google-genai>=1.30
+openai>=1.50
+httpx2>=2.0
